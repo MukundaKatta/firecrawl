@@ -657,7 +657,7 @@ end
 
 ### Community SDKs
 
-- [Go SDK](https://github.com/mendableai/firecrawl-go)
+- [Go SDK](https://github.com/firecrawl/firecrawl/tree/main/apps/go-sdk)
 - [Rust SDK](https://docs.firecrawl.dev/sdks/rust)
 
 ---
